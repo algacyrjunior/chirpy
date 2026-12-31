@@ -1,10 +1,5 @@
 # Chirpy
 
-## TODOs
-
-- Rewrite bash script in Python as a scripting exercise.
-- Create unit test to GetCleanedChirp.
-
 ## Database
 
 Connection string to database (dev, localhost only):
